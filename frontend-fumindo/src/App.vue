@@ -55,7 +55,7 @@ const editAsset = (asset) => {
 
 // 4. Hapus Data
 const deleteAsset = async (id) => {
-  if (confirm('Apakah Anda yakin ingin menghapus data ini?')) {
+  if (confirm('Apakah Anda yakin ingin menghapus data Asset ini?')) {
     try {
       await axios.delete(`${API_URL}/${id}`);
       await fetchAssets();
